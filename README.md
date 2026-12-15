@@ -129,7 +129,7 @@ Import the base & styles file in your SCSS files.
 
 All default settings are stored in `src/settings`. Copy 1 or more of these Sass maps to your own project and import them before you import the main file.
 
-Eg. to set your own gutters in `px` instead of `rem`, you would construct or import your own `$gutters` variable.
+Eg. to set your own gutters in `px` instead of `rem`, you would construct or import your own `$gutter` variable.
 Be sure to remove the `!default` flag for this variable.
 
 ```scss
@@ -158,13 +158,13 @@ This package implements the ideas from our [css-styleguide](https://github.com/s
 *Work in progress*
 
 ### Code Style
-- Install cscomb globally via `npm i csscomb -g` 
+- Install csscomb globally via `npm i csscomb -g` 
 - Put a `.csscomb.json` in root dir of your project
 - Run `csscomb src`
 
 ## Change log
 
-Please see [CHANGELOG](CHANGELOG.md) for more information what has changed recently.
+Please see [CHANGELOG](CHANGELOG.md) for more information on what has changed recently.
 
 ## Contributing
 
